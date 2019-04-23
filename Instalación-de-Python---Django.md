@@ -1,0 +1,1 @@
+En ese sitio, vamos a explicar una forma de instalar todo lo necesario para que el proyecto funcione
